@@ -1,0 +1,36 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --gold: #c8a84b;
+  --gold-light: #f0d080;
+  --dark: #0a0a0a;
+}
+
+html {
+  background: var(--dark);
+}
+
+body {
+  width: 100%;
+  background: var(--dark);
+  font-family: 'Georgia', serif;
+  overflow-x: hidden;
+  overflow-y: scroll;
+}
+
+canvas { cursor: default; }
+canvas:active { cursor: grabbing; }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #111; }
+::-webkit-scrollbar-thumb { background: #333; border-radius: 2px; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse-gold {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(200,168,75,0.4); }
+  50%       { box-shadow: 0 0 0 8px rgba(200,168,75,0); }
+}

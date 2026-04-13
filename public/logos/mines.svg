@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 72">
+  <!-- Orbital planet icon -->
+  <g transform="translate(36,36)">
+    <ellipse cx="0" cy="0" rx="14" ry="14" fill="none" stroke="#1a4a8a" stroke-width="2.5"/>
+    <ellipse cx="0" cy="0" rx="30" ry="12" fill="none" stroke="#1a4a8a" stroke-width="2" transform="rotate(-30)"/>
+    <line x1="-28" y1="-18" x2="28" y2="-18" stroke="#1a4a8a" stroke-width="1.5" opacity="0.4"/>
+    <line x1="-28" y1="18" x2="28" y2="18" stroke="#1a4a8a" stroke-width="1.5" opacity="0.4"/>
+  </g>
+  <!-- Divider -->
+  <line x1="78" y1="12" x2="78" y2="60" stroke="#1a4a8a" stroke-width="1.5"/>
+  <!-- PSL box -->
+  <rect x="86" y="18" width="44" height="36" fill="none" stroke="#1a4a8a" stroke-width="1.5"/>
+  <text x="108" y="43" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" fill="#1a4a8a" text-anchor="middle" letter-spacing="1">PSL</text>
+  <!-- Mines Paris text -->
+  <text x="140" y="34" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#1a4a8a" letter-spacing="0.5">MINES PARIS</text>
+  <text x="140" y="54" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" fill="#4a6a9a" letter-spacing="1">Research University</text>
+</svg>
